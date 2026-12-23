@@ -1,0 +1,178 @@
+{
+  "cost_cents": 10,
+  "development_arm_totals": {
+    "Mens E-Mail": {
+      "cents": 1906483,
+      "n": 12691,
+      "purchases": 157,
+      "visits": 2345
+    },
+    "No E-Mail": {
+      "cents": 910338,
+      "n": 12792,
+      "purchases": 82,
+      "visits": 1356
+    },
+    "Womens E-Mail": {
+      "cents": 1378537,
+      "n": 12917,
+      "purchases": 114,
+      "visits": 1973
+    }
+  },
+  "fixed_action": "Mens E-Mail",
+  "minimum_arm": 500,
+  "override_threshold_cents": 10,
+  "segments": {
+    "Multichannel|older": {
+      "action": "Mens E-Mail",
+      "arms": {
+        "Mens E-Mail": {
+          "cents": 84534,
+          "n": 481,
+          "purchases": 7,
+          "visits": 82
+        },
+        "No E-Mail": {
+          "cents": 0,
+          "n": 469,
+          "purchases": 0,
+          "visits": 42
+        },
+        "Womens E-Mail": {
+          "cents": 78615,
+          "n": 491,
+          "purchases": 7,
+          "visits": 83
+        }
+      },
+      "candidate_advantage_cents": null,
+      "support_ok": false
+    },
+    "Multichannel|recent": {
+      "action": "Womens E-Mail",
+      "arms": {
+        "Mens E-Mail": {
+          "cents": 165240,
+          "n": 1054,
+          "purchases": 17,
+          "visits": 232
+        },
+        "No E-Mail": {
+          "cents": 52073,
+          "n": 1113,
+          "purchases": 9,
+          "visits": 160
+        },
+        "Womens E-Mail": {
+          "cents": 259167,
+          "n": 1104,
+          "purchases": 18,
+          "visits": 203
+        }
+      },
+      "candidate_advantage_cents": 77.97852384291724,
+      "support_ok": true
+    },
+    "Phone|older": {
+      "action": "Mens E-Mail",
+      "arms": {
+        "Mens E-Mail": {
+          "cents": 268615,
+          "n": 2473,
+          "purchases": 25,
+          "visits": 327
+        },
+        "No E-Mail": {
+          "cents": 125662,
+          "n": 2519,
+          "purchases": 11,
+          "visits": 149
+        },
+        "Womens E-Mail": {
+          "cents": 180205,
+          "n": 2521,
+          "purchases": 13,
+          "visits": 264
+        }
+      },
+      "candidate_advantage_cents": 0.0,
+      "support_ok": true
+    },
+    "Phone|recent": {
+      "action": "Mens E-Mail",
+      "arms": {
+        "Mens E-Mail": {
+          "cents": 458423,
+          "n": 3079,
+          "purchases": 38,
+          "visits": 574
+        },
+        "No E-Mail": {
+          "cents": 340979,
+          "n": 3070,
+          "purchases": 27,
+          "visits": 317
+        },
+        "Womens E-Mail": {
+          "cents": 300677,
+          "n": 3137,
+          "purchases": 26,
+          "visits": 459
+        }
+      },
+      "candidate_advantage_cents": 0.0,
+      "support_ok": true
+    },
+    "Web|older": {
+      "action": "Mens E-Mail",
+      "arms": {
+        "Mens E-Mail": {
+          "cents": 320988,
+          "n": 2529,
+          "purchases": 27,
+          "visits": 435
+        },
+        "No E-Mail": {
+          "cents": 136635,
+          "n": 2469,
+          "purchases": 10,
+          "visits": 243
+        },
+        "Womens E-Mail": {
+          "cents": 203017,
+          "n": 2478,
+          "purchases": 18,
+          "visits": 370
+        }
+      },
+      "candidate_advantage_cents": 0.0,
+      "support_ok": true
+    },
+    "Web|recent": {
+      "action": "Mens E-Mail",
+      "arms": {
+        "Mens E-Mail": {
+          "cents": 608683,
+          "n": 3075,
+          "purchases": 43,
+          "visits": 695
+        },
+        "No E-Mail": {
+          "cents": 254989,
+          "n": 3152,
+          "purchases": 25,
+          "visits": 445
+        },
+        "Womens E-Mail": {
+          "cents": 356856,
+          "n": 3186,
+          "purchases": 32,
+          "visits": 594
+        }
+      },
+      "candidate_advantage_cents": 0.0,
+      "support_ok": true
+    }
+  }
+}

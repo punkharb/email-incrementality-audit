@@ -1,0 +1,178 @@
+{
+  "allocation_chi2_df2": 1.3146874999999998,
+  "arm_counts": {
+    "Mens E-Mail": 8616,
+    "No E-Mail": 8514,
+    "Womens E-Mail": 8470
+  },
+  "contrasts_by_cost_cents": {
+    "0": {
+      "fixed_minus_none": {
+        "ci95_usd": [
+          0.3419542230656523,
+          1.1678684331843476
+        ],
+        "mean_usd": 0.754911328125,
+        "se_usd": 0.2106924005404835
+      },
+      "segmented_minus_fixed": {
+        "ci95_usd": [
+          -0.25718831991113034,
+          0.041448476161130385
+        ],
+        "mean_usd": -0.107869921875,
+        "se_usd": 0.07618285614088284
+      },
+      "segmented_minus_none": {
+        "ci95_usd": [
+          0.2484355002314065,
+          1.0456473122685934
+        ],
+        "mean_usd": 0.64704140625,
+        "se_usd": 0.20337036021356808
+      }
+    },
+    "10": {
+      "fixed_minus_none": {
+        "ci95_usd": [
+          0.24195422306565234,
+          1.0678684331843475
+        ],
+        "mean_usd": 0.654911328125,
+        "se_usd": 0.2106924005404835
+      },
+      "segmented_minus_fixed": {
+        "ci95_usd": [
+          -0.25718831991113034,
+          0.041448476161130385
+        ],
+        "mean_usd": -0.107869921875,
+        "se_usd": 0.07618285614088284
+      },
+      "segmented_minus_none": {
+        "ci95_usd": [
+          0.1484355002314066,
+          0.9456473122685936
+        ],
+        "mean_usd": 0.54704140625,
+        "se_usd": 0.20337036021356808
+      }
+    },
+    "100": {
+      "fixed_minus_none": {
+        "ci95_usd": [
+          -0.6580457769343476,
+          0.16786843318434763
+        ],
+        "mean_usd": -0.24508867187500002,
+        "se_usd": 0.2106924005404835
+      },
+      "segmented_minus_fixed": {
+        "ci95_usd": [
+          -0.25718831991113034,
+          0.041448476161130385
+        ],
+        "mean_usd": -0.107869921875,
+        "se_usd": 0.07618285614088284
+      },
+      "segmented_minus_none": {
+        "ci95_usd": [
+          -0.7515644997685933,
+          0.04564731226859344
+        ],
+        "mean_usd": -0.35295859375,
+        "se_usd": 0.20337036021356808
+      }
+    },
+    "50": {
+      "fixed_minus_none": {
+        "ci95_usd": [
+          -0.15804577693434765,
+          0.6678684331843476
+        ],
+        "mean_usd": 0.254911328125,
+        "se_usd": 0.2106924005404835
+      },
+      "segmented_minus_fixed": {
+        "ci95_usd": [
+          -0.25718831991113034,
+          0.041448476161130385
+        ],
+        "mean_usd": -0.107869921875,
+        "se_usd": 0.07618285614088284
+      },
+      "segmented_minus_none": {
+        "ci95_usd": [
+          -0.2515644997685934,
+          0.5456473122685934
+        ],
+        "mean_usd": 0.14704140625,
+        "se_usd": 0.20337036021356808
+      }
+    }
+  },
+  "decision": "fixed",
+  "holdout_n": 25600,
+  "holdout_support": {
+    "Multichannel|older": {
+      "Mens E-Mail": 331,
+      "No E-Mail": 336,
+      "Womens E-Mail": 284
+    },
+    "Multichannel|recent": {
+      "Mens E-Mail": 711,
+      "No E-Mail": 688,
+      "Womens E-Mail": 700
+    },
+    "Phone|older": {
+      "Mens E-Mail": 1599,
+      "No E-Mail": 1626,
+      "Womens E-Mail": 1719
+    },
+    "Phone|recent": {
+      "Mens E-Mail": 2089,
+      "No E-Mail": 2112,
+      "Womens E-Mail": 2077
+    },
+    "Web|older": {
+      "Mens E-Mail": 1752,
+      "No E-Mail": 1683,
+      "Womens E-Mail": 1655
+    },
+    "Web|recent": {
+      "Mens E-Mail": 2134,
+      "No E-Mail": 2069,
+      "Womens E-Mail": 2035
+    }
+  },
+  "sql_reconciled": true,
+  "values_at_10c": {
+    "fixed": {
+      "email_share": 1.0,
+      "match_n": 8616,
+      "match_share": 0.3365625,
+      "net_of_email_cost_usd": 1.2179914062500001,
+      "purchase_rate": 0.012890625,
+      "revenue_usd": 1.31799140625,
+      "visit_rate": 0.1815234375
+    },
+    "none": {
+      "email_share": 0.0,
+      "match_n": 8514,
+      "match_share": 0.332578125,
+      "net_of_email_cost_usd": 0.563080078125,
+      "purchase_rate": 0.0046875,
+      "revenue_usd": 0.563080078125,
+      "visit_rate": 0.106171875
+    },
+    "segmented": {
+      "email_share": 1.0,
+      "match_n": 8605,
+      "match_share": 0.3361328125,
+      "net_of_email_cost_usd": 1.110121484375,
+      "purchase_rate": 0.0123046875,
+      "revenue_usd": 1.2101214843750001,
+      "visit_rate": 0.1768359375
+    }
+  }
+}

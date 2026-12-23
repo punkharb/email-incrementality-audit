@@ -1,0 +1,6 @@
+source.csv
+source.csv.gz
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env

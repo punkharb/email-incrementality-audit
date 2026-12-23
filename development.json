@@ -1,0 +1,55 @@
+{
+  "allocation_srm_chi2_df2": 2.00265625,
+  "contrasts": {
+    "Mens E-Mail": {
+      "conversion_delta_pp": 0.5960715144388614,
+      "revenue_ci95_unadjusted": [
+        0.4019821580454472,
+        1.1791897402269984
+      ],
+      "revenue_delta_usd": 0.7905859491362228,
+      "visits_delta_pp": 7.877286100282614
+    },
+    "Womens E-Mail": {
+      "conversion_delta_pp": 0.24153222844869507,
+      "revenue_ci95_unadjusted": [
+        0.01966230094032778,
+        0.6914988366794093
+      ],
+      "revenue_delta_usd": 0.35558056880986855,
+      "visits_delta_pp": 4.674069295942153
+    }
+  },
+  "rows": {
+    "Mens E-Mail": {
+      "avg_history": 245.947860688677,
+      "avg_recency": 5.780947127885903,
+      "n": 12691,
+      "newbie_share": 0.5019305019305019,
+      "purchases": 157,
+      "revenue_cents": 1906483,
+      "revenue_sq_cents": 45337940783,
+      "visits": 2345
+    },
+    "No E-Mail": {
+      "avg_history": 242.7697998749218,
+      "avg_recency": 5.75140712945591,
+      "n": 12792,
+      "newbie_share": 0.5056285178236398,
+      "purchases": 82,
+      "revenue_cents": 910338,
+      "revenue_sq_cents": 18613111070,
+      "visits": 1356
+    },
+    "Womens E-Mail": {
+      "avg_history": 244.3751993496942,
+      "avg_recency": 5.762715800882558,
+      "n": 12917,
+      "newbie_share": 0.504374080668886,
+      "purchases": 114,
+      "revenue_cents": 1378537,
+      "revenue_sq_cents": 30240006933,
+      "visits": 1973
+    }
+  }
+}
